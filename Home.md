@@ -1,1 +1,38 @@
-Welcome to the meteulken.github.io wiki!
+# Hoş Geldiniz!
+
+Merhaba! Bu blogda yazılım dünyası ve teknolojiyle ilgili çeşitli konularda içerikler paylaşacağım. Yazılım geliştirme, programlama dilleri, yapay zeka, veri bilimi, web geliştirme, ve daha birçok konuda makaleler ve rehberler sunacağım.
+
+## Blog İçeriği
+
+Bu blogda aşağıdaki gibi çeşitli konuları ele alacağım:
+
+- Yazılım Geliştirme Teknikleri
+- Programlama Dilleri ve Framework'ler
+- Yapay Zeka ve Makine Öğrenimi
+- Veri Bilimi ve Analitik
+- Web Geliştirme ve Frontend/Backend Teknolojileri
+- Veritabanı Yönetimi
+- Mobil Uygulama Geliştirme
+- Güvenlik ve Ağ Teknolojileri
+- Bilgisayar Bilimi Konuları
+
+## Yazar Hakkında
+
+Ben [Adınız Soyadınız](https://example.com) olarak bilgi paylaşmayı seven bir yazılım geliştiriciyim. Yazılım dünyasıyla ilgili öğrendiklerimi ve deneyimlerimi bu blogda sizinle paylaşmak için sabırsızlanıyorum.
+
+## İletişim
+
+Sorularınız, geri bildirimleriniz veya işbirliği talepleriniz için bana [e-posta](mailto:info@example.com) üzerinden ulaşabilirsiniz.
+
+## Blog Gönderileri
+
+Son yazılarımı aşağıdaki gibi listeleyebilirsiniz:
+
+- [Heap ve Stack Nedir ?](https://github.com/meteulken/meteulken.github.io/wiki/heap%E2%80%90ve%E2%80%90stack%E2%80%90nedir)
+- [Python ile Veri Analizi](blog/python-ile-veri-analizi.md)
+- [Web Tasarımında Trendler](blog/web-tasariminda-trendler.md)
+- [Yapay Zeka ve Etik](blog/yapay-zeka-ve-etik.md)
+
+---
+
+Bu blogda yazılım dünyası ve teknolojiyle ilgili konularda içerikler paylaşacağım. Sizlerle deneyimlerimi ve öğrendiklerimi aktararak bilgi paylaşımına katkıda bulunmayı hedefliyorum. İlgilendiğiniz konuları takip edebilir, blog gönderilerimi okuyabilir ve bana iletişime geçebilirsiniz. Teşekkür ederim!
