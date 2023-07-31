@@ -18,7 +18,7 @@ Bu blogda aşağıdaki gibi çeşitli konuları ele alacağım:
 
 ## Yazar Hakkında
 
-Ben [Adınız Soyadınız](https://example.com) olarak bilgi paylaşmayı seven bir yazılım geliştiriciyim. Yazılım dünyasıyla ilgili öğrendiklerimi ve deneyimlerimi bu blogda sizinle paylaşmak için sabırsızlanıyorum.
+Ben [Mete Ülken](meteulken.github.io) olarak bilgi paylaşmayı seven bir yazılım geliştiriciyim. Yazılım dünyasıyla ilgili öğrendiklerimi ve deneyimlerimi bu blogda sizinle paylaşmak için sabırsızlanıyorum.
 
 ## İletişim
 
