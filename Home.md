@@ -30,7 +30,7 @@ Son yazılarımı aşağıdaki gibi listeleyebilirsiniz:
 
 - [Heap ve Stack Nedir ?](https://github.com/meteulken/meteulken.github.io/wiki/heap%E2%80%90ve%E2%80%90stack%E2%80%90nedir)
 - [Sınıflar(Class) Nedir ?](https://github.com/meteulken/meteulken.github.io/wiki/S%C4%B1n%C4%B1flar%E2%80%90nedir)
-- [Web Tasarımında Trendler](blog/web-tasariminda-trendler.md)
+- [Bilgisayar Bilimlerinin Temel Yasaları](https://github.com/meteulken/meteulken.github.io/wiki/Bilgisayar-Bilimlerinin-Temel-Yasalar%C4%B1)
 - [Yapay Zeka ve Etik](blog/yapay-zeka-ve-etik.md)
 
 ---
